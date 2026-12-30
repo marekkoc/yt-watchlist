@@ -1,0 +1,21 @@
+Example videos. Copy this whole file and paste it into the field at the top of the app.
+
+AI
+https://www.youtube.com/watch?v=aircAruvnKk  But what is a neural network? (3Blue1Brown)
+https://www.youtube.com/watch?v=wjZofJX0v4M  Transformers, the tech behind LLMs (3Blue1Brown)
+https://www.youtube.com/watch?v=zjkBMFhNj_g  Intro to Large Language Models (Andrej Karpathy)
+https://www.youtube.com/watch?v=kCc8FmEb1nY  Let's build GPT: from scratch, in code, spelled out (Andrej Karpathy)
+
+Programming
+https://www.youtube.com/watch?v=YS4e4q9oBaU  Learn Go Programming (freeCodeCamp.org)
+https://www.youtube.com/watch?v=PAAkCSZUG1c  Go Proverbs (Rob Pike)
+https://www.youtube.com/watch?v=f84n5oFoZBc  Hammock Driven Development (Rich Hickey)
+
+Electronics and mathematics
+https://www.youtube.com/watch?v=LnzuMJLZRdU  "Hello, world" from scratch on a 6502 (Ben Eater)
+https://www.youtube.com/watch?v=spUNpyF58BY  But what is the Fourier Transform? (3Blue1Brown)
+
+Motivation and health
+https://www.youtube.com/watch?v=UF8uR6Z6KLc  Steve Jobs' 2005 Stanford Commencement Address (Stanford)
+https://www.youtube.com/watch?v=arj7oStGLkU  Inside the Mind of a Master Procrastinator (Tim Urban, TED)
+https://www.youtube.com/watch?v=5MuIMqhT8DM  Sleep Is Your Superpower (Matt Walker, TED)
